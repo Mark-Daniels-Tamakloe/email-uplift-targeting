@@ -1,0 +1,15 @@
+pandas
+polars
+numpy
+scipy
+statsmodels
+scikit-learn
+lightgbm
+scikit-uplift
+econml
+shap
+matplotlib
+seaborn
+streamlit
+jupyter
+ipykernel
